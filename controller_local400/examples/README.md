@@ -1,6 +1,16 @@
-# LOCAL400图案
+**English** · [简体中文](README.zh-CN.md)
 
-每个JSON为20行×20列，行0对应物理Y=5mm，行19对应Y=100mm。二进制文件是75字节数据体，不含帧头和CRC，发送器会添加。
-orientation图案：靠后第0行左侧短横、第0列向前7点，以及行15列16一个独立点，用于辨认方向。首次只装少量针、完成机械和电气调试后使用。
-blank为空白，cross为十字，border为边框，checker为棋盘，all为有效400点全亮。全亮不应作为第一次动力试验。
-所有二进制数据的最后25字节为0。不要使用旧600点全亮文件。
+# LOCAL400 example patterns
+
+Each JSON grid has 20 rows and 20 columns. Row 0 is at Y = 5 mm toward the rear of the active area. Row 19 is at Y = 100 mm. Each binary file contains the 75-byte payload. The sender supplies the header and CRC. The final 25 bytes are zero.
+
+| Pattern | What to look for |
+| --- | --- |
+| [blank](blank_20x20.json) | All pins low |
+| [orientation](orientation_20x20.json) | Short bar on the left of row 0, seven points along column 0, one isolated point at row 15, column 16 |
+| [cross](cross_20x20.json) | Row 10 and column 10 intersect at a single dot |
+| [border](border_20x20.json) | The four edges of the active area |
+| [checker](checker_20x20.json) | Alternating high and low pins |
+| [all](all_20x20.json) | All 400 active positions, reserved for the last stage of testing |
+
+Start with sparse pins after mechanical and electrical checks. Keep the 200 inactive positions clear. The old 600-point full pattern exceeds this profile.

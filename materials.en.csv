@@ -1,0 +1,18 @@
+Item,Specification,Quantity,Build record,Fit check
+MGN12 rail,"400 × 12 mm, 25 mm pitch, 12.5 mm end offset required",2 rails,"Purchased, end offset unmeasured",Install flush at front with 50 mm open at rear. Check offset before fitting.
+MGN12H carriage,"45.4 × 27 mm, height 13 mm, M3 holes at 20 × 20 mm",4,Check the actual carriage type and envelope,"Two H blocks per side, 110 mm center spacing. Check H versus C."
+P01 tactile pin,Original pin at 5 mm pitch,"400 active, 200 inactive","Printed, installed count pending",Leave inactive positions empty or verify each is down.
+P02/P03,Upper and revised lower pin guides,1 each,Reuse prints,"Keep original pitch, thickness and interfaces."
+P05,R4S 1A/1B/2A/2B,1 each,"Current release, print fit pending",Keep all four pieces on the same revision.
+P09,Carriage brackets,4,Printed,Keep the 110 mm spacing.
+P17,Rail risers and offset supports,4,Reuse with existing nuts,Leave two rear holes per side empty. Keep all 22 P05 points.
+Rail hardware,M3 × 18 cap screws and 2020 M3 T-nuts,32 sets,Existing stock,16 per rail. Use short screws on carriages.
+P49 / scan limits,P49 with SS-01GL and existing stop,1 per end,Reuse,Keep front assembly. Move rear assembly forward 50 mm onto P56.
+P56,"LOCAL400 rear limit bracket, 29 × 44 × 24 mm",1,New for the shorter rails,"PLA project, STL and STEP included."
+P56 side mount,"M5 × 10 screw, 1 mm flat washer and 2020 M5 T-nut",2 sets,Check stock,34 mm centers at 143 and 177 mm from rear.
+P56 top nuts,Standard M3 hex nuts,2,Check stock,Seat before installing P49 with existing M3 × 6 screws.
+P21/P22 and GT2 drive,"Belt arm, clamp, 20-tooth pulley and 6 mm belt",Existing set,Reuse,Keep belt path and 80 scan pulses/mm.
+Reset drive,"P11/P23, two P24 and two P25, T8 screw with 2 mm lead, LM8UU, 608 and collars",Existing set,Assembly pending verification,Retain 12 mm travel. Check both limits and actual pin reset.
+Controller and drivers,"NUCLEO-F446RE, two TMC2209 and three M122",Existing set,Purchased,"Use the firmware pinout, bus addresses and 20-coil mapping."
+Solenoids and P08/P13,20 × 12 V LSD-0730B with pushers and combs,20 channels,"Installed, powered direction pending",Measure one channel clear of the pin board. Check effective lift in addition to idle clearance.
+"Battery, main converter and emergency stop",Check nameplates against the power design,Existing set,Verify the main converter on the bench,Use the rated 12 V actuator supply. The small 5 V board serves the logic rail.

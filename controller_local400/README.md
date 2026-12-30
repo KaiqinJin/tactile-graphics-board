@@ -1,36 +1,43 @@
-# 触觉图形板 LOCAL400 V17 Rev 1
+**English** · [简体中文](README.zh-CN.md)
 
-本工程专用于400mm导轨的20列×20行固定窗口，目标板NUCLEO-F446RE。
-请先阅读上一级的[400 导轨局部显示方案](../00_先读_400导轨局部显示方案.md)，完成后限位/止挡前移50mm和物理验收，再运行。未完成实机调试。
+# LOCAL400 controller · V17 Rev 1
 
-VS Code打开本文件所在目录，PlatformIO环境nucleo_f446re，执行Build。工程父路径使用英文。
-platformio.ini固定平台、框架和工具链版本；编译产物在firmware。
+[Project home](../README.md) · [Mechanical setup](../LOCAL400.en.md) · [Validation](VALIDATION.en.md) · [Example patterns](examples/)
 
-- include/config.h：225mm工作行程、44工位、活动行0..19；微步条件见总说明。
-- include/core.h：回零、复位、写入、点动、软限位、故障和冷却状态机。
-- src/main.cpp：板级引脚、急停许可、M122 I2C及USB/UART串口协议。
-- tools/send_pattern.py：PC发送器，依赖pyserial。支持20×20 JSON；75字节数据体末25字节必须为0。
-- examples：六组图案和方向测试文件。
-- tests：原生状态机及板级适配测试、Python主机测试。
-- firmware/BUILD_INFO.json：编译源码/固件SHA256；不是实机验收报告。
+This PlatformIO project targets the **NUCLEO-F446RE** and the 20 × 20 window on 400 mm rails. Move the rear limit and stop forward by 50 mm and complete the [mechanical checks](../acceptance.en.csv) before enabling motion.
 
-状态S必须含v=17.0 profile=LOCAL400 active=20x20 q_min=-225 q_max=0。
-本修订额外返回 `rev=1`。启动时串口先报告状态，SDA 或 SCL 持续为低时跳过 I²C 初始化或访问。
-调试时断开动力电池，仅以 USB 给主控供电。串口用 115200 波特率，未使能时整行发送 `I2C` 加换行。
-回复分别标出 SDA、SCL 的电平和 A 0x45、B 0x46、C 0x47 的固件寄存器读取结果。
-`OK` 表示对应地址回应，`NO_REPLY` 表示读取失败，`SKIPPED` 表示有信号线为低，未发起读取。
-`I2C` 仅用于诊断，完整的输出全关读回仍由 `X` 完成。
-会话确认改为CONFIRM LOCAL400；旧CONFIRM V16无效。正常写入需明确ARM、H；发送器不自动解锁或回零。写入成功进入READ后动力关闭，下次需重新ARM、H。
-75字节协议保持原30×20布局，最后10行不参与刷新。无效帧被拒绝后旧帧也失效。
-不安装K230可以用PC串口完成演示；canmv_link_example.py只是可选串口辅助，不代表已经实现AI识别。
+## Build and test
 
-测试命令：
+Open this directory in VS Code with PlatformIO. Use a checkout path containing only ASCII characters so the ARM linker can write its map file. [platformio.ini](platformio.ini) pins the build dependencies. Run the following commands from this directory.
 
-```
+```sh
 python -m unittest discover -s tests -p "test*.py" -v
-tests\run_tests.cmd
 pio run -e nucleo_f446re
 ```
 
-原生C++脚本依赖本机VS2022 Community C++工具链。仅编译测试，不连接或上传板卡。
-首次构建由 PlatformIO 生成 .pio 缓存。
+On Windows, run `tests\run_tests.cmd` for the native C++ suites. The script uses the Visual Studio 2022 Community C++ tools. Once dependencies are installed, the build and simulated tests can run offline. PlatformIO creates its own local `.pio` cache.
+
+| File | Purpose |
+| --- | --- |
+| [config.h](include/config.h) | Scan travel of 225 mm, 44 stations, active rows 0–19 and step calibration |
+| [core.h](include/core.h) | Homing, reset, write, jogging, travel limits, faults and cooldown |
+| [main.cpp](src/main.cpp) | Motion permit, emergency stop, I²C diagnostics and serial commands |
+| [send_pattern.py](tools/send_pattern.py) | PC sender using pyserial. Reads 20 × 20 JSON or 75-byte payloads. |
+| [canmv_link_example.py](tools/canmv_link_example.py) | Optional K230 UART helper for a prepared grid |
+| [BUILD_INFO.json](firmware/BUILD_INFO.json) | SHA-256 digests of the build inputs and firmware files |
+
+## Check the USB connection
+
+Disconnect the drive battery and power the controller through ST-LINK USB. Use 115200 baud, 8N1, with a newline after each command. Keep the machine disarmed.
+
+| Command | Expected result |
+| --- | --- |
+| `PING 12345` | `PONG 12345` |
+| `S` | Look for `v=17.0 profile=LOCAL400 active=20x20 q_min=-225 q_max=0` and `rev=1`. |
+| `I2C` | Read SDA and SCL levels plus the firmware register at A (0x45), B (0x46) and C (0x47) when the driver logic is connected. |
+
+Rev 1 reports serial status before bus access. A line held low causes the controller to skip bus initialization or transfers. Each address reports `OK`, `NO_REPLY` or `SKIPPED`. The `X` command performs the separate all-outputs-off readback as part of fault clearing. See [wiring](../electronics/README.md).
+
+## Sending a pattern
+
+Install pyserial with `python -m pip install pyserial`. The protocol preserves the original 30 × 20 frame. The last 25 bytes must be zero. Rejection invalidates the previous frame too. The sender leaves confirmation, arming and homing to the operator. Use [the commissioning sequence](../LOCAL400.en.md) before requesting motion. Successful writing enters `READ` and drops the power permit. Arm and home again for the next write.

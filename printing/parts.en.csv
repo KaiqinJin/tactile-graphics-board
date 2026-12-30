@@ -1,0 +1,75 @@
+Part ID,Description,Design quantity,STL path,Use
+P01V8_solid_printed_pin_D3p8_L21p2,One-piece tactile pin,600,STL/P01V8_solid_printed_pin_D3p8_L21p2.stl,"600 holes on the original plate, 400 active pins in LOCAL400"
+P02V8_face_long_guides_integral_legs,Upper guide plate with integral feet,1,STL/P02V8_face_long_guides_integral_legs.stl,Check fit against the hardware
+P03V8_offset_loading_plate_D4p2_X0p7,Offset lower pin-loading plate,1,STL/P03V8_offset_loading_plate_D4p2_X0p7.stl,Check fit against the hardware
+P09V10_carriage_ear_L_135,Pin board to carriage bracket,1,STL/P09V10_carriage_ear_L_135.stl,Check fit against the hardware
+P09V10_carriage_ear_L_25,Pin board to carriage bracket,1,STL/P09V10_carriage_ear_L_25.stl,Check fit against the hardware
+P09V10_carriage_ear_R_135,Pin board to carriage bracket,1,STL/P09V10_carriage_ear_R_135.stl,Check fit against the hardware
+P09V10_carriage_ear_R_25,Pin board to carriage bracket,1,STL/P09V10_carriage_ear_R_25.stl,Check fit against the hardware
+P10V11_front_Nucleo_two_50x70_carriers,Front tray for the controller and two perfboards,1,STL/P10V11_front_Nucleo_two_50x70_carriers.stl,Check fit against the hardware
+P10V15_rear_M122_terminal_clearance,Rear tray for three M122 modules with cable clearance,1,STL/P10V15_rear_M122_terminal_clearance.stl,Check fit against the hardware
+P11_reset_platen_integral_ribs,Reset platen with ribs,1,STL/P11_reset_platen_integral_ribs.stl,Check fit against the hardware
+P12V14_LSD_five_adjustable_bank,Adjustable five-solenoid side mount,4,STL/P12V14_LSD_five_adjustable_bank.stl,Check fit against the hardware
+P13V14_five_stroke_stop,Five-channel mechanical stop comb for 3 mm travel,4,STL/P13V14_five_stroke_stop.stl,Check fit against the hardware
+P14V14_writer_tray_LSD,Tray for four solenoid banks,1,STL/P14V14_writer_tray_LSD.stl,Check fit against the hardware
+P17V14_rail_riser_L_1,"Left rail spacer and support, section 1",1,STL/P17V14_rail_riser_L_1.stl,Check fit against the hardware
+P17V14_rail_riser_L_2,"Left rail spacer and support, section 2",1,STL/P17V14_rail_riser_L_2.stl,Check fit against the hardware
+P17V14_rail_riser_R_1,"Right rail spacer and support, section 1",1,STL/P17V14_rail_riser_R_1.stl,Check fit against the hardware
+P17V14_rail_riser_R_2,"Right rail spacer and support, section 2",1,STL/P17V14_rail_riser_R_2.stl,Check fit against the hardware
+P18V10_scan_motor_seat_7mm_hex_nuts,Scan motor mount,1,STL/P18V10_scan_motor_seat_7mm_hex_nuts.stl,Check fit against the hardware
+P19V14_idler_inboard12,Idler tensioner with 12 mm inward offset,1,STL/P19V14_idler_inboard12.stl,Check fit against the hardware
+P21V16_limit_and_stop_tabs,Belt arm with separate switch and stop pads,1,STL/P21V16_limit_and_stop_tabs.stl,Check fit against the hardware
+P22_belt_outer_jaw,Timing belt clamp,1,STL/P22_belt_outer_jaw.stl,Check fit against the hardware
+P23V16_tower_L_screw_support,Left reset column with independent 608 bearing support,1,STL/P23V16_tower_L_screw_support.stl,Check fit against the hardware
+P23V16_tower_R_centered_limit_slots,Right reset column with recentered limit adjustment,1,STL/P23V16_tower_R_centered_limit_slots.stl,Check fit against the hardware
+P24V11_LM8UU_holder,LM8UU bearing seat,2,STL/P24V11_LM8UU_holder.stl,Check fit against the hardware
+P25V11_LM8UU_cap_no_preload,LM8UU cap and crossbar connector,2,STL/P25V11_LM8UU_cap_no_preload.stl,Check fit against the hardware
+P29V16_ribbed_two_bolt_nut_arm_ORIENT_R1,Reinforced two-screw T8 nut arm,1,STL/P29V16_ribbed_two_bolt_nut_arm_ORIENT_R1.stl,Check fit against the hardware
+P31V11_reset_motor_mount_D5coupler_ORIENT_R1,Reset motor mount,1,STL/P31V11_reset_motor_mount_D5coupler_ORIENT_R1.stl,Check fit against the hardware
+P34_base_1_1_V7,Base panel 1-1,1,STL/P34_base_1_1_V7.stl,Check fit against the hardware
+P34_base_1_2_V7,Base panel 1-2,1,STL/P34_base_1_2_V7.stl,Check fit against the hardware
+P34_base_2_1,Base panel 2-1,1,STL/P34_base_2_1.stl,Check fit against the hardware
+P34_base_2_2,Base panel 2-2,1,STL/P34_base_2_2.stl,Check fit against the hardware
+P35_base_joint_strap,Base joint strap,8,STL/P35_base_joint_strap.stl,Check fit against the hardware
+P37V11_insulating_support_10mm,Insulating board spacer,24,STL/P37V11_insulating_support_10mm.stl,Original quantity. Use P57/P58 for the M122 modules and omit P37 there.
+P40_side_rear_-1_integral_mounts,Rear compartment side panel,1,STL/P40_side_rear_-1_integral_mounts.stl,Check fit against the hardware
+P40_side_rear_1_integral_mounts,Rear compartment side panel,1,STL/P40_side_rear_1_integral_mounts.stl,Check fit against the hardware
+P41_side_front_-1_0_integral_mounts,Front side panel,1,STL/P41_side_front_-1_0_integral_mounts.stl,Check fit against the hardware
+P41_side_front_-1_1_integral_mounts,Front side panel,1,STL/P41_side_front_-1_1_integral_mounts.stl,Check fit against the hardware
+P41_side_front_1_0_integral_mounts,Front side panel,1,STL/P41_side_front_1_0_integral_mounts.stl,Check fit against the hardware
+P41_side_front_1_1_integral_mounts,Front side panel,1,STL/P41_side_front_1_1_integral_mounts.stl,Check fit against the hardware
+P42V14_front_end_1_IO_clearance,Front end panel with removable USB and power opening,1,STL/P42V14_front_end_1_IO_clearance.stl,Check fit against the hardware
+P42V16_front_intake_left_ORIENT_R1,Left front panel with air intake,1,STL/P42V16_front_intake_left_ORIENT_R1.stl,Check fit against the hardware
+P42_rear_end_0_integral_mounts,Rear end panel 0,1,STL/P42_rear_end_0_integral_mounts.stl,Check fit against the hardware
+P42_rear_end_1_integral_mounts,Rear end panel 1,1,STL/P42_rear_end_1_integral_mounts.stl,Check fit against the hardware
+P43_rear_roof_0_integral_mounts,Rear roof panel 0,1,STL/P43_rear_roof_0_integral_mounts.stl,Check fit against the hardware
+P43_rear_roof_1_integral_mounts,Rear roof panel 1,1,STL/P43_rear_roof_1_integral_mounts.stl,Check fit against the hardware
+P44V16_touch_ramp_0_0,Tactile reading area ramp 0/0,1,STL/P44V16_touch_ramp_0_0.stl,Check fit against the hardware
+P44V16_touch_ramp_0_1,Tactile reading area ramp 0/1,1,STL/P44V16_touch_ramp_0_1.stl,Check fit against the hardware
+P44V16_touch_ramp_1_0,Tactile reading area ramp 1/0,1,STL/P44V16_touch_ramp_1_0.stl,Check fit against the hardware
+P44V16_touch_ramp_1_1,Tactile reading area ramp 1/1,1,STL/P44V16_touch_ramp_1_1.stl,Check fit against the hardware
+P44bV11_step_wall_0_CSK6p8_ORIENT_R1,Compartment divider 0 with countersink clearance,1,STL/P44bV11_step_wall_0_CSK6p8_ORIENT_R1.stl,Check fit against the hardware
+P44bV11_step_wall_1_CSK6p8_ORIENT_R1,Compartment divider 1 with countersink clearance,1,STL/P44bV11_step_wall_1_CSK6p8_ORIENT_R1.stl,Check fit against the hardware
+P46V14_read_lid_flat_face_down,Protective cover for motion,1,STL/P46V14_read_lid_flat_face_down.stl,Check fit against the hardware
+P47AV11_removable_cable_bar,Removable cable entry bar,1,STL/P47AV11_removable_cable_bar.stl,Check fit against the hardware
+P47V11_split_cable_entry_panel,Removable power and USB entry panel,1,STL/P47V11_split_cable_entry_panel.stl,Check fit against the hardware
+P48_SS_switch_adjustable_bracket,Cover switch mount,1,STL/P48_SS_switch_adjustable_bracket.stl,Check fit against the hardware
+P49V16_limit_with_adjustable_stop,Scan limit bracket with adjustable M3 stop,2,STL/P49V16_limit_with_adjustable_stop.stl,Check fit against the hardware
+P50V13_reset_switch_flag_outboard8,Reset switch flag with 8 mm offset,1,STL/P50V13_reset_switch_flag_outboard8.stl,Check fit against the hardware
+P51_fan_finger_guard,Fan guard,1,STL/P51_fan_finger_guard.stl,Check fit against the hardware
+P52V13_cross_tie_136,136 mm frame crossmember,4,STL/P52V13_cross_tie_136.stl,Check fit against the hardware
+P53V13_foot_L_front,49 mm front left foot,1,STL/P53V13_foot_L_front.stl,Check fit against the hardware
+P53V13_foot_L_rear,49 mm rear left foot,1,STL/P53V13_foot_L_rear.stl,Check fit against the hardware
+P53V13_foot_R_front,49 mm front right foot,1,STL/P53V13_foot_R_front.stl,Check fit against the hardware
+P53V13_foot_R_rear,49 mm rear right foot,1,STL/P53V13_foot_R_rear.stl,Check fit against the hardware
+P54V16_608_outer_ring_cap,608 bearing outer race cap,1,STL/P54V16_608_outer_ring_cap.stl,Check fit against the hardware
+P55V16_inner_race_contact_ring,Inner race contact spacer,2,STL/P55V16_inner_race_contact_ring.stl,Check fit against the hardware
+P08R5A_MAIN_STEM_UP,Pusher body,20,STL/P08R5A_MAIN_STEM_UP.stl,Included in the production set of 45 pieces
+P08R5B_GATE_FLAT_DOWN,Pusher cap,20,STL/P08R5B_GATE_FLAT_DOWN.stl,Included in the production set of 45 pieces
+P05R4S_1A_FLAT_FACE_DOWN,Section 1 base A,1,STL/P05R4S_1A_FLAT_FACE_DOWN.stl,Included in the production set of 45 pieces
+P05R4S_1B_MEMBRANE_DOWN,Section 1 retaining cover B,1,STL/P05R4S_1B_MEMBRANE_DOWN.stl,Included in the production set of 45 pieces
+P05R4S_2A_FLAT_FACE_DOWN,Section 2 base A,1,STL/P05R4S_2A_FLAT_FACE_DOWN.stl,Included in the production set of 45 pieces
+P05R4S_2B_MEMBRANE_DOWN,Section 2 retaining cover B,1,STL/P05R4S_2B_MEMBRANE_DOWN.stl,Included in the production set of 45 pieces
+P56_LOCAL400_rear_limit_bracket,Rear limit bracket for 400 mm rails,1,STL/P56_LOCAL400_rear_limit_bracket.stl,Included in the production set of 45 pieces
+P57R2_M122_STAND,M122 stand,3,STL/P57R2_M122_STAND.stl,Separate R2 set
+P58R2_CORNER_RETAINER,M122 corner retainer,12,STL/P58R2_CORNER_RETAINER.stl,Separate R2 set

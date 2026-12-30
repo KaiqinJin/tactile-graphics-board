@@ -1,18 +1,25 @@
-# 从零件号找到打印文件
+**English** · [简体中文](README.zh-CN.md)
 
-[零件表](parts.csv)逐项列出模型、数量和使用条件。按零件编号在 [STL](STL/) 中找单件，按打印任务在 [3MF](plates/) 中找整盘。两种格式对应相同零件，选择一种打印即可。整盘项目针对 Bambu Lab P2S、0.4 mm 喷嘴和 PLA，保留原始方向及 100% 比例。换机器时核对打印范围、材料、支撑和切片预览。
+# 3D printing guide
 
-| 部件 | 成品数量 | 先核对什么 |
+[Project home](../README.md) · [Parts and quantities](parts.en.csv) · [Individual STL files](STL/) · [Production plates](plates/) · [Fit tests](trials/) · [STEP files](../hardware/STEP/)
+
+Find a part by its P number. Use a 3MF project to keep plate layout and print settings, or an STL to slice a single part. Count each finished item once. The supplied plates use a Bambu Lab P2S, a 0.4 mm nozzle and PLA at 100% scale. Keep their orientation. Check bed size, support placement, material and the layer preview if changing printers.
+
+## Which parts to print
+
+| Revision | Quantity | First check |
 | --- | --- | --- |
-| P01、P02、P03 | 原设计 600 孔，启用 400 点 | 按[有效区图](../图示/02_有效400点与停用区域.png)辨认行序，停用区留空或可靠保持在低位。 |
-| P05 R4S | 1A、1B、2A、2B 各 1 件 | 先打 [B 和 A 试片](trials/)，检查插针、保持和滑动阻力。四件使用同一版。[方向和紧固件](P05/05_图示/04_P05_R4S装机_前后上下和22颗螺丝.png) |
-| P08 R5 | 主体和夹盖各 20 件 | 先做[单路试装](P08R5/00_先读_打印数量与装配测试.md)。主体保留支撑，夹盖按平面摆放。单套通过后用 trials 内的两个 19_MORE 文件补齐。 |
-| P56 | 1 件 | [400 mm 导轨后限位支架](../图示/03_P56后限位支架与P49.png)，与 P49 配用。 |
-| P57 R2、P58 R2 | 3 底座、12 压片 | [M122 两盘](M122/)已排足数量，每板一座四片。[装配说明](M122固定件/00_打印数量与装配说明.md) |
+| P01, P02, P03 | 600 physical holes, 400 active | Match the [active window](../图示/02_有效400点与停用区域.png). Leave unused positions empty or verify each pin stays down. |
+| [P05 R4S](P05/README.md) | 1A, 1B, 2A and 2B, one each | Print the B and A entry samples first. Check retention, release and sliding resistance. Use a matched set. |
+| [P08 R5](P08R5/README.md) | 20 bodies and 20 caps | Validate one assembly first. Keep bed supports for A and place B flat. |
+| [P56](../图示/03_P56后限位支架与P49.png) | 1 | Relocate the rear P49 on the 400 mm rail version. |
+| [P57 R2 and P58 R2](M122固定件/README.md) | 3 stands and 12 retainers | Print each [M122 plate](M122/) once. Use one stand and four retainers per module. |
 
-**如何数清 45 件**  
-[7 盘清单](plates/00_正式装机件与数量.txt)包含 20 个 P08 主体、20 个夹盖、4 件 P05 和 1 个 P56。前两盘各有 20 件。使用单路验证加 19 套的方案后，跳过这两盘。M122 的 15 件固定件单列。原有框架、针板和传动件另查零件表。旧 P37 在 M122 位置已由 P57 和 P58 取代。
+## Count the plates once
 
-[夹具与试片](trials/)中 J08、J10、J11 和 TEST_ONLY 供试配。用于装机的 P08 试样合格后可以计入 20 套。若手推导轨出现卡滞，先核对两轨平行度、针板下方净空和 P05 入口，记录发生位置再调整。
+The [seven production projects](plates/) cover **45 parts**. Plates 01 and 02 each hold 20 pieces. Plates 03–06 hold one P05 piece each. Plate 07 holds P56. The separate M122 projects contain 15 mounting pieces. P57 and P58 replace P37 under the M122 modules. Check the [parts table](parts.en.csv) for the frame, pin guides and transmission.
 
-[关键零件 STEP](../hardware/STEP/)用于量尺寸和修改模型。[局部装配 STEP](../hardware/ASSEMBLY_LOCAL400_REFERENCE_DO_NOT_PRINT.step)用于查看导轨与限位关系，按零件表分别打印。P05、P08、固定件子目录里的说明保留了原版的打印顺序，归档后试片统一放在 trials，量产文件放在 plates 和 M122。
+For the first P08, use [the single-channel plate and gauges](trials/). If the pair passes, count it toward the 20 sets and print the two `19_MORE` plates once each. This replaces plates 01 and 02. J08, J10, J11 and the P05 TEST_ONLY pieces are fitting tools. If the board binds during hand travel, check rail alignment, clearance below the pin board and the P05 entry.
+
+The [reference STEP assembly](../hardware/ASSEMBLY_LOCAL400_REFERENCE_DO_NOT_PRINT.step) shows how the rails and limits fit together. Print the individual components listed in the table. Detailed instructions cover [pin retention](P05/README.md), [single-channel testing](P08R5/README.md) and [mounting the M122 boards](M122固定件/README.md).

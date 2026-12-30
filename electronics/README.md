@@ -1,19 +1,57 @@
-# 电磁铁、驱动板与主控
+**English** · [简体中文](README.zh-CN.md)
 
-[STM32 与面包板接线](01_面包板与三块M122_逐孔接线.png) · [电源分配图](02_12V分配与电磁铁端子.png) · [电磁铁输出端子图](03_20只电磁铁_全部OUT通道对应.png) · [逐路坐标表](channels.csv)
+# Controller, drivers and solenoids
 
-![写入组件和两侧线束](../photos/actuators.jpg)
+[Home](../README.md) · [Breadboard connections](01_面包板与三块M122_逐孔接线.png) · [12 V distribution](02_12V分配与电磁铁端子.png) · [Output terminals](03_20只电磁铁_全部OUT通道对应.png) · [Channel coordinates](channels.en.csv)
 
-四排各五只是机械位置。三块 M122 通过 I²C 接收控制指令。以 [config.h](../controller_local400/include/config.h) 和 [module_map.h](../controller_local400/include/module_map.h) 为准，线圈编号从 0 开始。
+![Actuator banks and the wiring along both sides of the writing mechanism](../photos/actuators.jpg)
 
-| 模块 | 地址 | 线圈编号，按程序通道从 0 递增 |
+## Find a coil
+
+Four mechanical banks each hold five coils. The controller distributes those coils across three I²C modules. Read the table from left to right in **zero-based software channel order**. For example, coil 7 belongs to module B, channel 2, register `0x22`. Trace the physical output label in the [terminal drawing](03_20只电磁铁_全部OUT通道对应.png) before connecting a lead.
+
+| Module | Address | Coil IDs in channel order |
 | --- | --- | --- |
-| A | 0x45 | 0、3、6、9、12、15、18 |
-| B | 0x46 | 1、4、7、10、13、16、19 |
-| C | 0x47 | 2、5、8、11、14、17 |
+| A | `0x45` | 0, 3, 6, 9, 12, 15, 18 |
+| B | `0x46` | 1, 4, 7, 10, 13, 16, 19 |
+| C | `0x47` | 2, 5, 8, 11, 14, 17 |
 
-照片里机器可能旋转过。先对照物理位置、模块地址和端子标识，再记录线号。程序通道从 0 开始，实物 OUT 标签见图。接线图采用 12 V 动力方案，实际降压输出、电磁铁规格和极性须按实物核实。电磁铁电源独立配电，面包板用于逻辑信号。断开 USB 和电池再改线。
+For coil index `i`, select the board by `i % 3`, its channel by `i // 3` and its mechanical bank by `i % 4`. The [firmware configuration](../controller_local400/include/config.h) and [channel mapping](../controller_local400/include/module_map.h) define these assignments. Photos were taken from several angles. Label each wire using the physical coil, board address and connector marking.
 
-只查主控时先用 USB 连接。驱动板逻辑供电、共地和 SDA/SCL 接妥后，保持动力断开，在未使能状态输入 `I2C`。三个地址各有一个结果，`OK` 表示读到寄存器，`NO_REPLY` 表示读取失败，`SKIPPED` 表示信号线被拉低而跳过读取。线圈动作另做单路验证。
+[Perfboard front and back](02_洞洞板正反面与双驱动接线.png) · [Single driver socket soldering](04_一只驱动的排母_背面焊点_STEP示例.png)
 
-![三块驱动板和面包板的逐孔示意](01_面包板与三块M122_逐孔接线.png)
+## Reading the wiring figures
+
+| Drawing label | English | Drawing label | English |
+| --- | --- | --- | --- |
+| 面包板 | Breadboard | 逐孔接线 | Individual hole assignments |
+| 共地 | Common ground | 逻辑供电 | Logic supply |
+| 电池 | Battery | 降压器 | Step-down converter |
+| 电磁铁 | Solenoid | 通道 | Channel |
+| 正面 | Component side | 背面 | Solder side |
+
+## Logic and power
+
+Disconnect USB and the battery before changing wiring. Use the breadboard for logic and route the 12 V solenoid supply through its own distribution wiring. Verify the converter output, coil ratings and polarity on the actual equipment.
+
+| NUCLEO-F446RE | Breadboard connection shared by A, B and C |
+| --- | --- |
+| GND | Common logic ground |
+| 3V3 | Logic supply. Verify the current budget for all three boards |
+| D14 / PB9 | SDA |
+| D15 / PB8 | SCL |
+
+![Four separate breadboard columns distribute ground, logic supply, SDA and SCL to three M122 modules](01_面包板与三块M122_逐孔接线.png)
+
+## Read the bus status
+
+Check the controller over USB alone first. Once the driver logic has power, a common ground and both signal lines connected, keep actuator power disconnected. Send `I2C` while disarmed. Read the SDA and SCL levels and each board’s reply.
+
+| Reply | Interpretation |
+| --- | --- |
+| `OK` | The firmware register at that address could be read. |
+| `NO_REPLY` | The read failed. Check the address and logic connections. |
+| `SKIPPED` | A line was low and the read was skipped. |
+| `ERR I2C DISARM FIRST` | The diagnostic requires the controller to be disarmed. |
+
+Record single-coil motion separately on the [acceptance sheet](../acceptance.en.csv).

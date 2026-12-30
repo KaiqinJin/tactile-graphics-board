@@ -1,19 +1,23 @@
-# 原型装配实拍
+**English** · [简体中文](README.zh-CN.md)
 
-## 写入机构与移动针板
+# Prototype photographs
 
-![底板、写入阵列和分开放置的导轨针板](prototype.jpg)
+[Project home](../README.md) · [Assembly sequence](../drawings/README.md)
 
-左侧底板上方安装了驱动模块，中间四组电磁铁负责写入，下方白色开发板为主控。右侧黄色触点位于滑动针板。这里记录的是合装前的位置关系。
+## Writing mechanism and moving pin board
 
-## 四排推头与线束
+![Base with controller and actuator banks next to the pin board and its rails](prototype.jpg)
 
-![电磁铁推头及出线](actuators.jpg)
+On the left, the driver boards sit above the four solenoid banks and the white STM32 development board sits below them. The yellow tips on the right are the touch surface. This photo shows the two assemblies before the frame was fitted to the base.
 
-每一排有五个推头。红色线束沿两侧汇集，按[通道表](../electronics/channels.csv)辨认线圈编号。照片中的线束仍在整理中。
+## Solenoids and wire routing
 
-## 核对净空
+![Four rows of five pushers with red leads running to either side](actuators.jpg)
 
-![从侧面观察第一组推头与导轨下方支架](clearance.jpg)
+Follow each lead back to a physical coil and check its [channel number](../electronics/channels.en.csv). The photo shows wiring in progress.
 
-观察上方导轨下伸的固定块与最靠边的推头。手动移动时，这两处要留出通过空间。对照 [P17 装配图](../drawings/P17与金属导轨_装配图/) 检查安装方向。
+## Rail clearance
+
+![Side view of the gap between an outer pusher and a support projecting below the rail](clearance.jpg)
+
+Look at the block projecting below the rail above the outermost pusher. Both parts need clearance throughout travel. Check the [P17 drawings](../drawings/P17与金属导轨_装配图/) for orientation.
