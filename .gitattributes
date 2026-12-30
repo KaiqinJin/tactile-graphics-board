@@ -1,0 +1,9 @@
+* -text
+*.3mf binary
+*.stl binary
+*.step binary
+*.bin binary
+*.elf binary
+*.jpg binary
+*.png binary
+*.pdf binary

@@ -1,0 +1,11 @@
+.pio/
+__pycache__/
+*.py[cod]
+*.obj
+*.exe
+*.log
+.vscode/
+.env
+.env.*
+.DS_Store
+Thumbs.db

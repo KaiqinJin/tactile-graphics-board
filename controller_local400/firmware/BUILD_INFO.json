@@ -1,0 +1,24 @@
+{
+  "board": "nucleo_f446re",
+  "platform": "ststm32@20.0.0",
+  "physical_commissioning_performed": false,
+  "sources": {
+    "platformio.ini": "4ef83fd60497438da75d8a8369629a7ac0d238c789e2a91869e5fbffb2a74a45",
+    "tools/export_firmware.py": "3584a27ab400c5138c2b0a742ba307855d60a044374fc02d5c7b2f404882e5a3",
+    "include/command_args.h": "a06a7861224e645d66fce570f2cf825b0c1f0d083a06655fdf21c2684bd27106",
+    "include/config.h": "433042f308a159f3234751624265698200a4eb2dfe01f3b6a9e7aa047a1b2ca3",
+    "include/core.h": "ac8e20185d8965cc6895372cd02e648af1169fb15ea983d2d79262f1b60231c6",
+    "include/critical.h": "affb65123c1e120ffa5c1496ee5c952a9453325b753bfbc0633503ad26c709a5",
+    "include/link_owner.h": "5a303eb481cf69a01fd5dfc7487759a8b338ef718c066d1e4f617a4fcd1b0841",
+    "include/module_driver.h": "984904d0bdff026c35a2cb850e71a9abf8b7dd54c08c39953ccef57c6fd3b5d3",
+    "include/module_map.h": "52368d75a526966f92d0001027287d3a737c2f20d2be342b95619c708c576159",
+    "include/pins.h": "6e822fd086dcf665b070ba1be447a59f43121129a8aa2f5ab8e7f93aa02e8bd6",
+    "include/protocol.h": "0d3c44816c99f3563fc4b58a7a56b9e034f0c4adde1df2a3087ae18b541c8810",
+    "src/main.cpp": "e8bd8b5921fceba0cc0aea8dcc0191eb25e80245304d89203fafcab0f9845805"
+  },
+  "firmware": {
+    "firmware.bin": "c82878264a79a38b579be128e737cc07bd3aef824d77b6a0b358ce0405c8870c",
+    "firmware.elf": "55689d5ad08233c07f0f7387e82902089980dc915c92651620adc1ddebac1a3c",
+    "firmware.hex": "0edf379c3aa3094e512adb7575fdeb5bca75f215951e1629f13fe67968d2d7cd"
+  }
+}

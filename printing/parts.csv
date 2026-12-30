@@ -1,0 +1,75 @@
+﻿文件编号,名称,设计数量,STL文件,使用条件
+P01V8_solid_printed_pin_D3p8_L21p2,一体打印顶针,600,STL/P01V8_solid_printed_pin_D3p8_L21p2.stl,600 为原全板孔位，LOCAL400 仅激活 400 点
+P02V8_face_long_guides_integral_legs,上导板及一体支脚,1,STL/P02V8_face_long_guides_integral_legs.stl,按实物匹配
+P03V8_offset_loading_plate_D4p2_X0p7,偏心装针下导板,1,STL/P03V8_offset_loading_plate_D4p2_X0p7.stl,按实物匹配
+P09V10_carriage_ear_L_135,针板与滑块连接耳,1,STL/P09V10_carriage_ear_L_135.stl,按实物匹配
+P09V10_carriage_ear_L_25,针板与滑块连接耳,1,STL/P09V10_carriage_ear_L_25.stl,按实物匹配
+P09V10_carriage_ear_R_135,针板与滑块连接耳,1,STL/P09V10_carriage_ear_R_135.stl,按实物匹配
+P09V10_carriage_ear_R_25,针板与滑块连接耳,1,STL/P09V10_carriage_ear_R_25.stl,按实物匹配
+P10V11_front_Nucleo_two_50x70_carriers,主控及两块洞洞板前托盘,1,STL/P10V11_front_Nucleo_two_50x70_carriers.stl,按实物匹配
+P10V15_rear_M122_terminal_clearance,三块M122托盘：插头及线束通道,1,STL/P10V15_rear_M122_terminal_clearance.stl,按实物匹配
+P11_reset_platen_integral_ribs,复位压板及加强筋,1,STL/P11_reset_platen_integral_ribs.stl,按实物匹配
+P12V14_LSD_five_adjustable_bank,LSD-0730B五路可调侧装座,4,STL/P12V14_LSD_five_adjustable_bank.stl,按实物匹配
+P13V14_five_stroke_stop,五路3mm行程机械限位梳,4,STL/P13V14_five_stroke_stop.stl,按实物匹配
+P14V14_writer_tray_LSD,电磁铁四组安装托盘,1,STL/P14V14_writer_tray_LSD.stl,按实物匹配
+P17V14_rail_riser_L_1,导轨垫座及移位托台-1/1,1,STL/P17V14_rail_riser_L_1.stl,按实物匹配
+P17V14_rail_riser_L_2,导轨垫座及移位托台-1/2,1,STL/P17V14_rail_riser_L_2.stl,按实物匹配
+P17V14_rail_riser_R_1,导轨垫座及移位托台1/1,1,STL/P17V14_rail_riser_R_1.stl,按实物匹配
+P17V14_rail_riser_R_2,导轨垫座及移位托台1/2,1,STL/P17V14_rail_riser_R_2.stl,按实物匹配
+P18V10_scan_motor_seat_7mm_hex_nuts,扫描电机安装座,1,STL/P18V10_scan_motor_seat_7mm_hex_nuts.stl,按实物匹配
+P19V14_idler_inboard12,惰轮张紧座：轴线内移12mm,1,STL/P19V14_idler_inboard12.stl,按实物匹配
+P21V16_limit_and_stop_tabs,皮带臂：开关及独立止挡接触台,1,STL/P21V16_limit_and_stop_tabs.stl,按实物匹配
+P22_belt_outer_jaw,同步带夹紧块,1,STL/P22_belt_outer_jaw.stl,按实物匹配
+P23V16_tower_L_screw_support,左复位立柱：独立608轴承支撑,1,STL/P23V16_tower_L_screw_support.stl,按实物匹配
+P23V16_tower_R_centered_limit_slots,右复位立柱：限位重新居中及加长调节,1,STL/P23V16_tower_R_centered_limit_slots.stl,按实物匹配
+P24V11_LM8UU_holder,LM8UU轴承座,2,STL/P24V11_LM8UU_holder.stl,按实物匹配
+P25V11_LM8UU_cap_no_preload,LM8UU压盖及横梁连接件,2,STL/P25V11_LM8UU_cap_no_preload.stl,按实物匹配
+P29V16_ribbed_two_bolt_nut_arm_ORIENT_R1,T8螺母臂：双螺钉连接及加强筋,1,STL/P29V16_ribbed_two_bolt_nut_arm_ORIENT_R1.stl,按实物匹配
+P31V11_reset_motor_mount_D5coupler_ORIENT_R1,复位步进电机座,1,STL/P31V11_reset_motor_mount_D5coupler_ORIENT_R1.stl,按实物匹配
+P34_base_1_1_V7,底板,1,STL/P34_base_1_1_V7.stl,按实物匹配
+P34_base_1_2_V7,底板,1,STL/P34_base_1_2_V7.stl,按实物匹配
+P34_base_2_1,底板,1,STL/P34_base_2_1.stl,按实物匹配
+P34_base_2_2,底板,1,STL/P34_base_2_2.stl,按实物匹配
+P35_base_joint_strap,底板拼接条,8,STL/P35_base_joint_strap.stl,按实物匹配
+P37V11_insulating_support_10mm,板卡与模块绝缘支撑块,24,STL/P37V11_insulating_support_10mm.stl,历史数量。M122 已改用 P57/P58，勿重复叠加
+P40_side_rear_-1_integral_mounts,后舱侧板,1,STL/P40_side_rear_-1_integral_mounts.stl,按实物匹配
+P40_side_rear_1_integral_mounts,后舱侧板,1,STL/P40_side_rear_1_integral_mounts.stl,按实物匹配
+P41_side_front_-1_0_integral_mounts,前部侧板,1,STL/P41_side_front_-1_0_integral_mounts.stl,按实物匹配
+P41_side_front_-1_1_integral_mounts,前部侧板,1,STL/P41_side_front_-1_1_integral_mounts.stl,按实物匹配
+P41_side_front_1_0_integral_mounts,前部侧板,1,STL/P41_side_front_1_0_integral_mounts.stl,按实物匹配
+P41_side_front_1_1_integral_mounts,前部侧板,1,STL/P41_side_front_1_1_integral_mounts.stl,按实物匹配
+P42V14_front_end_1_IO_clearance,前端板1：可拆USB与电源穿线窗口,1,STL/P42V14_front_end_1_IO_clearance.stl,按实物匹配
+P42V16_front_intake_left_ORIENT_R1,前左面板：增加散热进气缝,1,STL/P42V16_front_intake_left_ORIENT_R1.stl,按实物匹配
+P42_rear_end_0_integral_mounts,端板,1,STL/P42_rear_end_0_integral_mounts.stl,按实物匹配
+P42_rear_end_1_integral_mounts,端板,1,STL/P42_rear_end_1_integral_mounts.stl,按实物匹配
+P43_rear_roof_0_integral_mounts,后舱顶板,1,STL/P43_rear_roof_0_integral_mounts.stl,按实物匹配
+P43_rear_roof_1_integral_mounts,后舱顶板,1,STL/P43_rear_roof_1_integral_mounts.stl,按实物匹配
+P44V16_touch_ramp_0_0,阅读区低边框斜坡 0/0,1,STL/P44V16_touch_ramp_0_0.stl,按实物匹配
+P44V16_touch_ramp_0_1,阅读区低边框斜坡 0/1,1,STL/P44V16_touch_ramp_0_1.stl,按实物匹配
+P44V16_touch_ramp_1_0,阅读区低边框斜坡 1/0,1,STL/P44V16_touch_ramp_1_0.stl,按实物匹配
+P44V16_touch_ramp_1_1,阅读区低边框斜坡 1/1,1,STL/P44V16_touch_ramp_1_1.stl,按实物匹配
+P44bV11_step_wall_0_CSK6p8_ORIENT_R1,高低舱隔板0：沉头避让,1,STL/P44bV11_step_wall_0_CSK6p8_ORIENT_R1.stl,按实物匹配
+P44bV11_step_wall_1_CSK6p8_ORIENT_R1,高低舱隔板1：沉头避让,1,STL/P44bV11_step_wall_1_CSK6p8_ORIENT_R1.stl,按实物匹配
+P46V14_read_lid_flat_face_down,移动时使用的防护盖,1,STL/P46V14_read_lid_flat_face_down.stl,按实物匹配
+P47AV11_removable_cable_bar,穿线面板可拆压条,1,STL/P47AV11_removable_cable_bar.stl,按实物匹配
+P47V11_split_cable_entry_panel,外置电源及USB可拆穿线面板,1,STL/P47V11_split_cable_entry_panel.stl,按实物匹配
+P48_SS_switch_adjustable_bracket,防护盖限位开关座,1,STL/P48_SS_switch_adjustable_bracket.stl,按实物匹配
+P49V16_limit_with_adjustable_stop,扫描限位座：独立M3调节止挡,2,STL/P49V16_limit_with_adjustable_stop.stl,按实物匹配
+P50V13_reset_switch_flag_outboard8,复位限位触发片外移8mm,1,STL/P50V13_reset_switch_flag_outboard8.stl,按实物匹配
+P51_fan_finger_guard,风扇防护网,1,STL/P51_fan_finger_guard.stl,按实物匹配
+P52V13_cross_tie_136,136mm框架短横撑,4,STL/P52V13_cross_tie_136.stl,按实物匹配
+P53V13_foot_L_front,49mm打印脚座L-front,1,STL/P53V13_foot_L_front.stl,按实物匹配
+P53V13_foot_L_rear,49mm打印脚座L-rear,1,STL/P53V13_foot_L_rear.stl,按实物匹配
+P53V13_foot_R_front,49mm打印脚座R-front,1,STL/P53V13_foot_R_front.stl,按实物匹配
+P53V13_foot_R_rear,49mm打印脚座R-rear,1,STL/P53V13_foot_R_rear.stl,按实物匹配
+P54V16_608_outer_ring_cap,608外圈限位盖,1,STL/P54V16_608_outer_ring_cap.stl,按实物匹配
+P55V16_inner_race_contact_ring,轴承内圈接触隔环,2,STL/P55V16_inner_race_contact_ring.stl,按实物匹配
+P08R5A_MAIN_STEM_UP,新推头主体,20,STL/P08R5A_MAIN_STEM_UP.stl,已计入 45 件整盘包
+P08R5B_GATE_FLAT_DOWN,新推头夹盖,20,STL/P08R5B_GATE_FLAT_DOWN.stl,已计入 45 件整盘包
+P05R4S_1A_FLAT_FACE_DOWN,P05第一段A,1,STL/P05R4S_1A_FLAT_FACE_DOWN.stl,已计入 45 件整盘包
+P05R4S_1B_MEMBRANE_DOWN,P05第一段B,1,STL/P05R4S_1B_MEMBRANE_DOWN.stl,已计入 45 件整盘包
+P05R4S_2A_FLAT_FACE_DOWN,P05第二段A,1,STL/P05R4S_2A_FLAT_FACE_DOWN.stl,已计入 45 件整盘包
+P05R4S_2B_MEMBRANE_DOWN,P05第二段B,1,STL/P05R4S_2B_MEMBRANE_DOWN.stl,已计入 45 件整盘包
+P56_LOCAL400_rear_limit_bracket,400mm轨道后限位支架,1,STL/P56_LOCAL400_rear_limit_bracket.stl,已计入 45 件整盘包
+P57R2_M122_STAND,M122底座,3,STL/P57R2_M122_STAND.stl,R2 另列
+P58R2_CORNER_RETAINER,M122压片,12,STL/P58R2_CORNER_RETAINER.stl,R2 另列
